@@ -1,0 +1,7 @@
+*.asv
+*.autosave
+slprj/
+*.log
+*.tmp
+figures/
+*.slxc
