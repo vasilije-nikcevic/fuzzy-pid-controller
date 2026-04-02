@@ -78,7 +78,7 @@ This introduces a controlled form of nonlinearity, improving responsiveness with
 
 ---
 
-## ▶️ How to Run
+##  How to Run
 
 1. Ensure that all required files are located in the same directory:
    - Simulink model (`.slx`)
@@ -93,7 +93,7 @@ This introduces a controlled form of nonlinearity, improving responsiveness with
 
 ##  Results
 
-### 🔹 Reference Tracking
+###  Reference Tracking
 
 #### Initial (Ziegler–Nichols-based fuzzy PID)
 - Aggressive response  
